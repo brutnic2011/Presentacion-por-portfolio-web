@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <!--para el carrusel-->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+    <link rel="stylesheet" type="text/css" href="//cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css"/>
+    <script type="text/javascript" src="//cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"></script>
+</head>
+<body>
+    <header class="header">
+        <a href="#">
+            <img class="header_logo" src="img.png" alt="Logo" style="width: 100px; height: 100px;">
+        </a>
+        <div class="burger-menu">
+            <span></span>
+        </div>
+        <nav class="main-nav">
+            <ul class="nav-list">
+                <li class="list-item"><a href="#">Bienvenido</a></li>
+                <li class="list-item"><a href="#">Sobre mi</a></li>
+                <li class="list-item"><a href="#">Mis Proyectos</a></li>
+                <li class="list-item"><a href="#">Skills</a></li>
+                <li class="list-item"><a href="#">Contactos</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="bienvenido">
+        <h1 class="welcome">Bienvenido a mi portfolio web</h1>
+        <button class="boton" onclick="fondo_negro()">Cambiar color de fondo</button>
+    </section>
+
+    <main class="main">
+        <h1 class="about_me">Sobre mi</h1>
+        <p class="description">Me llamo Bruno Trias, soy de Uruguay, nací en 2011 (actualmente tengo 15 años), tengo una hermana llamada Luciana, me gusta programar, jugar al padel, armar cubos rubik y los videojuegos, empeze en kodland a principios de 2023. A mi hermana le gusta hacer manualidades y cuando hago un proyecto, al completarlos varias veces viene a verlos.</p>
+    </main>
+
+    <section class="proyectos">
+        <h1 class="contacto">Mis Proyectos</h1>
+        <div class="carrusel">
+            <div class="carrusel_item">
+                <img src="pro1.png" class="image" alt="img 1">
+                <p class="title">proyecto con figma (agenda para dentista)</p>
+            </div>
+            <div class="carrusel_item">
+                <img src="pro2.png" class="image" alt="img 2">
+                <p class="title">portfolio web con figma</p>
+            </div>
+            <div class="carrusel_item">
+                <img src="pro3.png" class="image" alt="img 3">
+                <p class="title">proyecto con bootstrap</p>
+            </div>
+            <div class="carrusel_item">
+                <img src="pro4.png" class="image" alt="img 4">
+                <p class="title">proyecto creado por IA</p>
+            </div>
+            <div class="carrusel_item">
+                <img src="pro5.png" class="image" alt="img 5">
+                <p class="title">proyecto apoyado con IA</p>
+            </div>
+            <div class="carrusel_item">
+                <img src="pro6.png" class="image" alt="img 6">
+                <p class="title">Aprendiendo sobre carruseles</p>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <div class="abajo">
+        <h1 class="skill">skills:</h1>
+            <div class="skills">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQuBRZlXW9qBBrbViMY6_2k3k3xlVJHbRO-YzpQ0k95Kg&s=10" alt="python" class="python">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTzi74HWf_nZ_puQgAuH8slDQ8hIpGwfnYf1zkPID4K5Q&s=10" alt="html" class="html">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQR_5QmtkcWLqiNB5AIKS2M8UY5dobNo9bfjGdb63bXew&s" alt="roblox" class="roblox">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTchDcEeTebJ8so6Oj_EDQ1VyKUSndXP2LKA-e2GC3-gA&s=10" alt="css" class="css">
+                <img src="https://cdn-icons-png.flaticon.com/128/4726/4726005.png" alt="javascript" class="js">
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <h1 class="contacto">Contactame en mis redes sociales:</h1>
+        <ul>
+            <li><a href="https://x.com/?lang=es"><img src="twitter.png" alt="twitter" class="twitter"></a></li>
+            <li><a href="https://www.facebook.com"><img src="facebook.png" alt="facebook" class="facebook"></a></li>
+            <li><a href="https://www.instagram.com"><img src="instagram.png" alt="instagram" class="instagram"></a></li>
+            <li><a href="https://www.reddit.com"><img src="reddit.png" alt="reddit" class="reddit"></a></li>
+            <p style="background-color: rgb(51, 51, 51); border-radius: 10%;">whatsapp: +598 98 859 105</p>
+        </ul>
+    </footer>
+<script src="main.js"></script>
+</body>
+</html>
+
